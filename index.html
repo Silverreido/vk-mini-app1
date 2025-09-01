@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Мое VK приложение</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #5181b8 0%, #3a6ea5 100%);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+        button {
+            background: #ff5c5c;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        button:hover {
+            background: #ff7c7c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Мое первое приложение!</h1>
+        <p>Привет! Это работает!</p>
+        
+        <div id="user-info"></div>
+        
+        <button onclick="showNotification()">Уведомление</button>
+        <button onclick="getUserInfo()">Мой профиль</button>
+        <button onclick="openVKLink()">Открыть VK</button>
+    </div>
+
+    <script src="https://unpkg.com/@vkontakte/vk-bridge/dist/browser.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
